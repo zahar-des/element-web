@@ -1,0 +1,7 @@
+{
+  "appId": "com.bsw.messenger",
+  "name": "bsw-messenger",
+  "productName": "BSW messenger",
+  "description": "Corporate secure messenger",
+  "protocols": ["bsw-messenger", "bsw"]
+}
